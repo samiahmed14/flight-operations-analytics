@@ -1,0 +1,4 @@
+month,flights,delayed,mean_delay_min,positive_delay_minutes,delay_rate_pct,ci_low_pct,ci_high_pct
+2001-01,3454,723,6.06,39436,20.93,19.61,22.32
+2001-02,2987,775,10.07,43561,25.95,24.41,27.55
+2001-03,3559,795,7.64,44383,22.34,21.0,23.74

@@ -1,0 +1,26 @@
+{
+  "flights": 10000,
+  "delayed_flights": 2293,
+  "on_time_pct": 77.07,
+  "delay_rate_pct": 22.93,
+  "delay_ci_pct": [
+    22.12,
+    23.76
+  ],
+  "mean_signed_delay_min": 7.82,
+  "median_delay_min": 0.0,
+  "p90_delay_min": 38.0,
+  "positive_delay_minutes": 127380,
+  "origins": 201,
+  "destinations": 212,
+  "routes": 2585,
+  "start": "2001-01-01",
+  "end": "2001-03-31",
+  "quality": {
+    "source_rows": 10000,
+    "valid_rows": 10000,
+    "invalid_rows": 0,
+    "exact_duplicate_rows_retained": 0,
+    "missing_cells": 0
+  }
+}
